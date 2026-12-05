@@ -2,7 +2,7 @@
 
 [ourportico.com](https://ourportico.com) shows how families and small teams use Portico. The intro has six use-case cards. Each card links to a step-by-step journey page with screenshots. The illustrative family stories follow the cards.
 
-Essay site: [porticonow.com](https://porticonow.com) · Product onboarding: [web.porticoworks.dev](https://web.porticoworks.dev)
+Why we do this: [porticonow.com](https://porticonow.com) · Product onboarding: [web.porticoworks.dev](https://web.porticoworks.dev)
 
 ## Update the site
 
@@ -86,6 +86,6 @@ Do not add a wildcard (`*`) record. Propagation can take up to 24 hours.
 | URL | Repo | Role |
 | --- | --- | --- |
 | ourportico.com | this repo | Illustrative family stories |
-| porticonow.com | porticonow-site | Essay / why home data |
+| porticonow.com | porticonow-site | Why we do this / control + placement |
 | web.porticoworks.dev | ws-website | Product + onboarding |
 | porticoworks.dev | porticoworks-site | Company + legal |
