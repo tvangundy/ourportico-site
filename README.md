@@ -12,6 +12,8 @@ Why we do this: [porticonow.com](https://porticonow.com) · Product onboarding: 
 
 No build tools. Preview with `task preview` (http://localhost:4324). Override the port with `task preview PORT=8080`. The journey links point at folders, so opening `index.html` straight from disk won't follow them.
 
+Analytics uses the shared Portico Tag Manager container, loaded only after a visitor allows analytics cookies. Global Privacy Control and Essential only keep analytics off. Tracked URLs omit query strings, fragments, and email addresses. Local preview stays quiet unless the URL includes `?analytics_debug=1`.
+
 ## Journeys
 
 Use-case cards in `index.html` (`#uses`) link to `journeys/<slug>/index.html`. All pages share `styles.css` and `journeys/journey.js`.
